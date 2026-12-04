@@ -8,6 +8,7 @@
 		<sandbox pkgcode="sandbox"/>
 		<gnrcore_test pkgcode="gnrcore:test"/>
 		<fatt pkgcode="fatt" />
+		<gnrdbextra_ltx pkgcode="gnrdbextra:ltx"/>
 	</packages>
 	<authentication pkg="sandbox">
 		<py_auth defaultTags="user" method="authenticate" pkg="adm"/>

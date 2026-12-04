@@ -39,3 +39,6 @@ dati_cliente.xml
 instances/sandboxms/site/data/
 instances/sandboxms/site/
 .env.compose*
+
+# Playwright MCP artifacts (UI testing)
+.playwright-mcp/
