@@ -29,7 +29,7 @@ class GnrCustomWebPage(object):
     @public_method
     def areaTriangolo(self,b=None,h=None):
         print('calcolo',b,h)
-        return int((b or 0) * (h or 0) /  2)
+        return (b or 0) * (h or 0) / 2
     
     
     def colorMaker(self,pane):

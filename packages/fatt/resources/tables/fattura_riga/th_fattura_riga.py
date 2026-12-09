@@ -74,7 +74,7 @@ class ViewFromFattura(BaseComponent):
         else:
             row['sconto']=0
         row['prezzo_totale'] = decimalRound(row['quantita'] * (row['prezzo_unitario']-row['sconto']))
-        row['iva'] = decimalRound(int(row['aliquota_iva'] * row['prezzo_totale']/100))
+        row['iva'] = decimalRound(row['aliquota_iva'] * row['prezzo_totale'] / 100)
         return row
 
     def th_options(self):
